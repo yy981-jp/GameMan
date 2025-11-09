@@ -4,3 +4,4 @@ notification_helper
 Updater
 Config
 delfile
+unins000

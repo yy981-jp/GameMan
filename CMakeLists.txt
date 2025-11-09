@@ -5,6 +5,7 @@ add_compile_options(-fdiagnostics-color=always)
 set(CMAKE_CXX_STANDARD 23)
 
 find_package(Qt6 REQUIRED COMPONENTS Core Gui Widgets OpenGLWidgets)
+find_package(Boost REQUIRED COMPONENTS locale)
 
 # ソースファイル
 file(GLOB SOURCES src/*.cpp)
@@ -18,4 +19,5 @@ target_link_libraries(${PROJECT_NAME} PRIVATE
 	Qt6Core
 	Qt6Gui
 	Qt6Widgets
+	Boost::locale
 )
