@@ -1,0 +1,6 @@
+UnityCrashHandler64
+UnityCrashHandler32
+notification_helper
+Updater
+Config
+delfile
